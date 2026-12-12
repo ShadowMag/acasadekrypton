@@ -1,0 +1,27 @@
+{
+    "animais": [],
+    "adotantes": [],
+    "estoque": [
+        {
+            "id": "6b1ca0c2e31123.85696701",
+            "nome": "ração wiskas para castrados",
+            "quantidade": 5,
+            "valor_unitario": 19.989999999999998,
+            "mes_ano": "2026-12"
+        }
+    ],
+    "adocoes": [
+        {
+            "id": "6b1ca0e2158f11.13873752",
+            "animal_id": "6b1c94bdbdbb43.46817856",
+            "adotante_id": "6b1c9ff37af484.09981721",
+            "data_adocao": "2022-11-18"
+        },
+        {
+            "id": "6b1ca0f4ddf657.34545635",
+            "animal_id": "6b1c9fab51b270.94197959",
+            "adotante_id": "6b1c9ff37af484.09981721",
+            "data_adocao": "2026-10-05"
+        }
+    ]
+}
